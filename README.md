@@ -2,6 +2,7 @@
 
 Site web vitrine complet, moderne, élégant et responsive conçu pour le restaurant indien **SUVAI** (**SAS SUVAI**), situé à Tremblay-en-France.
 
+> **Site en ligne (HTTPS) :** [https://mhksho.github.io/suvai-restaurant/](https://mhksho.github.io/suvai-restaurant/)  
 > **Adresse :** 32 avenue Pasteur, 93290 Tremblay-en-France  
 > **Téléphone :** [01 48 65 67 80](tel:+33148656780)  
 > **Itinéraire :** [Ouvrir dans Google Maps](https://www.google.com/maps/search/?api=1&query=32+avenue+Pasteur+93290+Tremblay-en-France)
@@ -51,13 +52,11 @@ suvai-restaurant/
 ### Ouvrir en local
 Double-cliquez simplement sur `index.html` pour l'ouvrir dans votre navigateur, ou servez le dossier via n'importe quel serveur HTTP statique.
 
-### Déployer gratuitement en HTTPS (GitHub Pages)
-1. Rendez-vous dans **Settings → Pages** de ce dépôt GitHub.
-2. Sous **Build and deployment**, sélectionnez **Deploy from a branch**.
-3. Choisissez la branche `main` et le dossier `/ (root)`, puis cliquez sur **Save**.
-4. Le site sera automatiquement accessible en HTTPS en quelques instants.
+### Hébergement en HTTPS (GitHub Pages activé)
+Le site est déployé automatiquement depuis la branche `main` avec **HTTPS forcé (`Enforce HTTPS`)** :
+- URL publique : **https://mhksho.github.io/suvai-restaurant/**
 
-*(Fonctionne également par simple glisser-déposer sur **Netlify**, **Cloudflare Pages** ou tout hébergeur web classique.)*
+*(Compatible également avec **Netlify**, **Cloudflare Pages** ou tout hébergeur web classique.)*
 
 ---
 
