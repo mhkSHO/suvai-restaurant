@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Force la mise à niveau des requêtes en HTTPS -->
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <meta name="description" content="SUVAI — Restaurant indien traditionnel et authentique au 32 avenue Pasteur, 93290 Tremblay-en-France. Cuisine faite maison, épices fraîches, sur place et à emporter.">
+  <title>SUVAI — Restaurant Indien à Tremblay-en-France</title>
+
+  <!-- Empêche une requête 404 sur /favicon.ico dans la console -->
+  <link rel="icon" href="data:,">
+
+  <!-- Polices Google Fonts chargées uniquement en HTTPS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style locale (chemin relatif) -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       BARRE DE NAVIGATION FIXE EN HAUT
+       ========================================================= -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <!-- Logo texte -->
+      <a href="#accueil" class="brand-logo" aria-label="SUVAI - Retour à l'accueil">
+        <span class="brand-name">SUVAI</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <!-- Bouton menu burger (visible uniquement sur mobile) -->
+      <button
+        type="button"
+        class="burger-btn"
+        id="burger-btn"
+        aria-label="Ouvrir le menu de navigation"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+
+      <!-- Liens de navigation -->
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link">Accueil</a></li>
+          <li><a href="#restaurant" class="nav-link">Le Restaurant</a></li>
+          <li><a href="#carte" class="nav-link">La Carte</a></li>
+          <li><a href="#infos" class="nav-link">Infos &amp; Accès</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         1. SECTION ACCUEIL (HERO PLEIN ÉCRAN)
+         ========================================================= -->
+    <section id="accueil" class="hero">
+      <div class="hero-ornament" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-kicker">Tremblay-en-France &middot; Cuisine Indienne Authentique</p>
+        <h1 class="hero-title">SUVAI — Restaurant Indien</h1>
+        <p class="hero-subtitle">
+          Cuisine indienne traditionnelle et authentique à Tremblay-en-France
+        </p>
+        <div class="hero-divider" aria-hidden="true">
+          <span></span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 1L10 6L15 8L10 10L8 15L6 10L1 8L6 6L8 1Z" fill="currentColor"/>
+          </svg>
+          <span></span>
+        </div>
+        <div class="hero-actions">
+          <a href="#carte" class="btn btn-primary">Voir la carte</a>
+          <a href="#contact" class="btn btn-outline">Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. SECTION LE RESTAURANT
+         ========================================================= -->
+    <section id="restaurant" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Notre Maison</p>
+          <h2 class="section-title">Le Restaurant</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <!-- Présentation authentique (2 paragraphes) -->
+        <div class="about-text">
+          <p>
+            Au cœur de Tremblay-en-France, <strong>SUVAI</strong> vous invite à un voyage culinaire
+            fidèle aux grandes traditions gastronomiques de l'Inde. Chaque plat est élaboré à partir
+            de recettes familiales transmises avec soin, où les épices fraîchement moulues — cardamome,
+            cumin, curcuma, coriandre et safran — révèlent toute leur richesse aromatique sans jamais
+            masquer la fraîcheur des ingrédients.
+          </p>
+          <p>
+            De nos grillades parfumées saisies au four traditionnel <em>tandoor</em> jusqu'à nos
+            pains naans dorés à la minute et nos currys longuement mijotés, nous mettons un point
+            d'honneur à vous accueillir dans une atmosphère chaleureuse et conviviale, que ce soit
+            pour un déjeuner en semaine, un dîner en famille ou une commande à emporter.
+          </p>
+        </div>
+
+        <!-- 3 cartes d'atouts -->
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c-1.5 2-1.5 4 0 6"/>
+                <path d="M8 5c-1.2 1.6-1.2 3.2 0 4.8"/>
+                <path d="M16 5c-1.2 1.6-1.2 3.2 0 4.8"/>
+                <path d="M4 12h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7v-2z"/>
+                <path d="M2 12h20"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Cuisine faite maison</h3>
+            <p class="feature-desc">
+              Sauces mijotées chaque jour, marinades préparées sur place et pains naans façonnés à la main.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Épices authentiques</h3>
+            <p class="feature-desc">
+              Des mélanges d'épices sélectionnées et dosées avec équilibre, du doux au généreusement relevé.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Sur place &amp; à emporter</h3>
+            <p class="feature-desc">
+              Installez-vous dans notre salle à l'ambiance tamisée ou emportez nos spécialités fraîchement préparées.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SECTION LA CARTE (AVEC FILTRE INTERACTIF JS)
+         ========================================================= -->
+    <section id="carte" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Nos Spécialités</p>
+          <h2 class="section-title">La Carte</h2>
+          <div class="section-line" aria-hidden="true"></div>
+          <p class="section-lead">
+            Découvrez une sélection de nos plats emblématiques préparés à la commande.
+          </p>
+        </div>
+
+        <!-- Boutons de filtre par catégorie -->
+        <div class="menu-filters" role="group" aria-label="Filtrer la carte par catégorie">
+          <button type="button" class="filter-btn active" data-filter="tous" aria-pressed="true">
+            Tous
+          </button>
+          <button type="button" class="filter-btn" data-filter="entrees" aria-pressed="false">
+            Entrées
+          </button>
+          <button type="button" class="filter-btn" data-filter="plats" aria-pressed="false">
+            Plats
+          </button>
+          <button type="button" class="filter-btn" data-filter="naans" aria-pressed="false">
+            Naans &amp; Accompagnements
+          </button>
+          <button type="button" class="filter-btn" data-filter="desserts" aria-pressed="false">
+            Desserts &amp; Boissons
+          </button>
+        </div>
+
+        <!-- Grille des plats -->
+        <div class="menu-grid" id="menu-grid">
+
+          <!-- ENTRÉES -->
+          <article class="card menu-item" data-category="entrees">
+            <div class="menu-item-top">
+              <span class="menu-badge">Entrée</span>
+              <span class="menu-price">5,50 €</span>
+            </div>
+            <h3 class="menu-name">Samossa Légumes</h3>
+            <p class="menu-desc">
+              Beignets triangulaires croustillants farcis aux pommes de terre, petits pois et épices douces.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="entrees">
+            <div class="menu-item-top">
+              <span class="menu-badge">Entrée</span>
+              <span class="menu-price">7,50 €</span>
+            </div>
+            <h3 class="menu-name">Poulet Tikka</h3>
+            <p class="menu-desc">
+              Morceaux de blanc de poulet marinés au yaourt et aux épices traditionnelles, grillés au four tandoor.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="entrees">
+            <div class="menu-item-top">
+              <span class="menu-badge">Entrée</span>
+              <span class="menu-price">5,00 €</span>
+            </div>
+            <h3 class="menu-name">Pakora d'oignons</h3>
+            <p class="menu-desc">
+              Fins beignets d'oignons dorés à la farine de pois chiches parfumée au cumin et à la coriandre.
+            </p>
+          </article>
+
+          <!-- PLATS -->
+          <article class="card menu-item" data-category="plats">
+            <div class="menu-item-top">
+              <span class="menu-badge">Plat</span>
+              <span class="menu-price">14,50 €</span>
+            </div>
+            <h3 class="menu-name">Butter Chicken</h3>
+            <p class="menu-desc">
+              Poulet grillé au tandoor nappé d'une sauce onctueuse à la tomate, au beurre clarifié et aux épices douces.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="plats">
+            <div class="menu-item-top">
+              <span class="menu-badge">Plat</span>
+              <span class="menu-price">14,90 €</span>
+            </div>
+            <h3 class="menu-name">Poulet Tikka Masala</h3>
+            <p class="menu-desc">
+              Blanc de poulet rôti puis mijoté dans une sauce riche aux tomates, oignons, gingembre et garam masala.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="plats">
+            <div class="menu-item-top">
+              <span class="menu-badge">Plat</span>
+              <span class="menu-price">15,90 €</span>
+            </div>
+            <h3 class="menu-name">Agneau Rogan Josh</h3>
+            <p class="menu-desc">
+              Gigot d'agneau fondant mijoté lentement à la façon du Cachemire avec cardamome, cannelle et tomates.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="plats">
+            <div class="menu-item-top">
+              <span class="menu-badge">Plat</span>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <h3 class="menu-name">Poulet Biryani</h3>
+            <p class="menu-desc">
+              Riz basmati long grain mijoté au poulet mariné, safran, noix de cajou, raisins secs et épices entières.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="plats">
+            <div class="menu-item-top">
+              <div class="menu-badges-group">
+                <span class="menu-badge">Plat</span>
+                <span class="menu-badge menu-badge-veg">Végétarien</span>
+              </div>
+              <span class="menu-price">13,50 €</span>
+            </div>
+            <h3 class="menu-name">Palak Paneer végétarien</h3>
+            <p class="menu-desc">
+              Dés de fromage frais indien maison mijotés dans une crème d'épinards finement épicée à l'ail et au cumin.
+            </p>
+          </article>
+
+          <!-- NAANS & ACCOMPAGNEMENTS -->
+          <article class="card menu-item" data-category="naans">
+            <div class="menu-item-top">
+              <span class="menu-badge">Naans &amp; Accompagnements</span>
+              <span class="menu-price">4,00 €</span>
+            </div>
+            <h3 class="menu-name">Cheese Naan</h3>
+            <p class="menu-desc">
+              Pain traditionnel indien à la farine de blé, fourré au fromage fondant et cuit sur les parois du tandoor.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="naans">
+            <div class="menu-item-top">
+              <span class="menu-badge">Naans &amp; Accompagnements</span>
+              <span class="menu-price">2,50 €</span>
+            </div>
+            <h3 class="menu-name">Naan Nature</h3>
+            <p class="menu-desc">
+              Galette de pain moelleuse et légère fraîchement sortie du four tandoor, idéale pour accompagner les sauces.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="naans">
+            <div class="menu-item-top">
+              <span class="menu-badge">Naans &amp; Accompagnements</span>
+              <span class="menu-price">3,50 €</span>
+            </div>
+            <h3 class="menu-name">Riz Basmati parfumé</h3>
+            <p class="menu-desc">
+              Riz basmati long grain cuit à la vapeur, délicatement parfumé aux graines de cumin et à la cardamome.
+            </p>
+          </article>
+
+          <!-- DESSERTS & BOISSONS -->
+          <article class="card menu-item" data-category="desserts">
+            <div class="menu-item-top">
+              <span class="menu-badge">Desserts &amp; Boissons</span>
+              <span class="menu-price">4,50 €</span>
+            </div>
+            <h3 class="menu-name">Lassi Mangue</h3>
+            <p class="menu-desc">
+              Boisson traditionnelle rafraîchissante et onctueuse au yaourt battu et à la pulpe de mangue mûre.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="desserts">
+            <div class="menu-item-top">
+              <span class="menu-badge">Desserts &amp; Boissons</span>
+              <span class="menu-price">5,00 €</span>
+            </div>
+            <h3 class="menu-name">Gulab Jamun</h3>
+            <p class="menu-desc">
+              Perles pâtissières dorées au lait, servies tièdes dans un sirop délicat à l'eau de rose et à la cardamome.
+            </p>
+          </article>
+
+          <article class="card menu-item" data-category="desserts">
+            <div class="menu-item-top">
+              <span class="menu-badge">Desserts &amp; Boissons</span>
+              <span class="menu-price">5,00 €</span>
+            </div>
+            <h3 class="menu-name">Halwa maison</h3>
+            <p class="menu-desc">
+              Douceur traditionnelle à la semoule fine torréfiée, parfumée au safran et garnie d'amandes effilées.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SECTION INFOS PRATIQUES & ACCÈS
+         ========================================================= -->
+    <section id="infos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Nous Trouver</p>
+          <h2 class="section-title">Infos Pratiques &amp; Accès</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="infos-grid">
+          <!-- Colonne 1 : Horaires d'ouverture -->
+          <div class="card info-card">
+            <h3 class="info-card-title">Horaires d'ouverture</h3>
+            <ul class="hours-list">
+              <li class="hours-row">
+                <span class="hours-day">Mardi au Dimanche (Midi)</span>
+                <span class="hours-time">11h30 – 14h30</span>
+              </li>
+              <li class="hours-row">
+                <span class="hours-day">Mardi au Dimanche (Soir)</span>
+                <span class="hours-time">18h30 – 22h30</span>
+              </li>
+              <li class="hours-row hours-closed">
+                <span class="hours-day">Lundi</span>
+                <span class="hours-time">Fermé</span>
+              </li>
+            </ul>
+            <p class="info-note">Horaires indicatifs modifiables.</p>
+          </div>
+
+          <!-- Colonne 2 : Coordonnées & Google Maps -->
+          <div class="card info-card">
+            <h3 class="info-card-title">Coordonnées</h3>
+            <dl class="details-list">
+              <div class="detail-item">
+                <dt>Raison sociale</dt>
+                <dd>SAS SUVAI</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Adresse</dt>
+                <dd>32 avenue Pasteur, 93290 Tremblay-en-France</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Téléphone</dt>
+                <dd>
+                  <!-- Numéro facilement modifiable ici (href et texte affiché) -->
+                  <a href="tel:+33148656780" class="phone-link">01 48 65 67 80</a>
+                </dd>
+              </div>
+            </dl>
+            <div class="info-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=32+avenue+Pasteur+93290+Tremblay-en-France"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Itinéraire Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SECTION CONTACT & DEMANDE DE RÉSERVATION
+         ========================================================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Réservation</p>
+          <h2 class="section-title">Contact &amp; Demande de Réservation</h2>
+          <div class="section-line" aria-hidden="true"></div>
+          <p class="section-lead">
+            Remplissez le formulaire ci-dessous pour réserver une table ou nous laisser un message.
+          </p>
+        </div>
+
+        <div class="card form-card">
+          <!-- Bandeau d'erreur (affiché par JS si un champ obligatoire manque) -->
+          <div id="form-error" class="form-banner form-banner-error" role="alert" hidden></div>
+
+          <!-- Bandeau vert de confirmation (affiché par JS après validation) -->
+          <div id="form-success" class="form-banner form-banner-success" role="status" aria-live="polite" hidden>
+            Votre demande a bien été prise en compte, nous vous rappellerons pour confirmer.
+          </div>
+
+          <form id="reservation-form" class="reservation-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Nom <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="nom"
+                  name="nom"
+                  placeholder="Votre nom complet"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="telephone">Téléphone <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="telephone"
+                  name="telephone"
+                  placeholder="Ex. 06 12 34 56 78"
+                  autocomplete="tel"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date souhaitée <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="date"
+                  id="date"
+                  name="date"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="couverts">Nombre de couverts <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="number"
+                  id="couverts"
+                  name="couverts"
+                  min="1"
+                  max="20"
+                  placeholder="Ex. 2"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message (horaire souhaité, demande particulière…)</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Ex. Dîner à 20h00, préférence pour des plats peu épicés…"
+              ></textarea>
+            </div>
+
+            <div class="form-submit-wrap">
+              <button type="submit" class="btn btn-primary btn-full">Envoyer la demande</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       6. PIED DE PAGE (FOOTER)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; 2026 SAS SUVAI — 32 avenue Pasteur, 93290 Tremblay-en-France
+      </p>
+
+      <nav class="footer-links" aria-label="Liens rapides">
+        <a href="#accueil">Accueil</a>
+        <a href="#restaurant">Le Restaurant</a>
+        <a href="#carte">La Carte</a>
+        <a href="#infos">Infos &amp; Accès</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="legal-trigger" id="open-legal-modal">
+          Mentions légales
+        </button>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODALE MENTIONS LÉGALES (GÉRÉE EN JAVASCRIPT)
+       ========================================================= -->
+  <div
+    class="modal-overlay"
+    id="legal-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="legal-modal-title"
+    hidden
+  >
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <h2 id="legal-modal-title" class="modal-title">Mentions légales</h2>
+        <button
+          type="button"
+          class="modal-close"
+          id="close-legal-modal"
+          aria-label="Fermer les mentions légales"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <h3>Éditeur du site</h3>
+        <p>
+          <strong>SAS SUVAI</strong><br>
+          32 avenue Pasteur, 93290 Tremblay-en-France, France<br>
+          Téléphone : 01 48 65 67 80
+        </p>
+
+        <h3>Hébergement</h3>
+        <p>
+          Site vitrine statique conçu pour un hébergement sécurisé en HTTPS
+          (coordonnées de l'hébergeur à compléter lors de la mise en ligne).
+        </p>
+
+        <h3>Propriété intellectuelle</h3>
+        <p>
+          L'ensemble des textes, éléments graphiques et contenus présents sur ce site
+          sont la propriété exclusive de SAS SUVAI, sauf mention contraire.
+        </p>
+
+        <h3>Données personnelles</h3>
+        <p>
+          Les informations saisies dans le formulaire de demande de réservation sont
+          destinées uniquement à la prise de contact par le restaurant afin de confirmer
+          votre demande. Aucune donnée n'est vendue ou transmise à des tiers.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline" id="close-legal-modal-btn">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script JavaScript local (chemin relatif) -->
+  <script src="./script.js"></script>
+</body>
+</html>
